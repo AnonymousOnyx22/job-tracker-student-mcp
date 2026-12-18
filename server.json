@@ -6,12 +6,12 @@
     "url": "https://github.com/AnonymousOnyx22/job-tracker-student-mcp",
     "source": "github"
   },
-  "version": "0.1.1",
+  "version": "0.1.2",
   "packages": [
     {
       "registryType": "npm",
       "identifier": "job-tracker-student-mcp",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "transport": {
         "type": "stdio"
       }

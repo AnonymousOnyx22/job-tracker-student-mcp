@@ -1,6 +1,8 @@
 # Changelog
 
-## Unreleased
+## 0.1.2
+
+- Update dependencies, including the MCP SDK (1.32.3), TypeScript 7.1 and Vitest 5.1.
 
 - Added `import_applications` to load many applications from CSV text, for example a spreadsheet list. It needs company and role columns, skips bad rows and lists them with their row number, and warns about likely duplicates. The CSV from `export_report` can be imported as is.
 - `update_application` now accepts an optional `interview_date`, so a wrong interview date can be fixed without changing the stage. An empty `interview_date` clears it, and `list_upcoming` shows the corrected date.
