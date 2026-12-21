@@ -1,6 +1,6 @@
 {
   "name": "job-tracker-student-mcp",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Job application tracker MCP server that works offline. Track internships, jobs, interviews and deadlines, see what is coming up, and export to CSV or Markdown. No account and no API keys.",
   "type": "module",
   "main": "build/src/index.js",
@@ -57,7 +57,14 @@
     "mcp",
     "mcp server",
     "model-context-protocol",
-    "job-tracker-student-mcp"
+    "job-tracker-student-mcp",
+    "mcp-server",
+    "claude",
+    "claude-desktop",
+    "claude-code",
+    "cursor",
+    "windsurf",
+    "education"
   ],
   "author": "AnonymousOnyx22",
   "license": "MIT",
@@ -65,7 +72,7 @@
     "type": "git",
     "url": "git+https://github.com/AnonymousOnyx22/job-tracker-student-mcp.git"
   },
-  "homepage": "https://github.com/AnonymousOnyx22/job-tracker-student-mcp#readme",
+  "homepage": "https://brightspacemcp.com/more-mcps/",
   "bugs": {
     "url": "https://github.com/AnonymousOnyx22/job-tracker-student-mcp/issues"
   },
